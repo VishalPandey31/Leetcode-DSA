@@ -72,6 +72,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
+| [0868-binary-gap](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0868-binary-gap) |
 ## Simulation
 |  |
 | ------- |
