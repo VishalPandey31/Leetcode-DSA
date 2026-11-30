@@ -10,6 +10,7 @@
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 ## Array
 |  |
 | ------- |
@@ -81,6 +82,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 ## Memoization
 |  |
 | ------- |
@@ -105,6 +107,7 @@
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
@@ -113,5 +116,10 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
