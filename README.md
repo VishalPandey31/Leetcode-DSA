@@ -109,17 +109,24 @@
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
