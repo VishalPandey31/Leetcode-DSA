@@ -37,6 +37,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
+| [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Trie
 |  |
 | ------- |
@@ -110,17 +111,20 @@
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -129,4 +133,8 @@
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
