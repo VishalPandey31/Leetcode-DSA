@@ -112,12 +112,14 @@
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -125,10 +127,12 @@
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
