@@ -20,6 +20,7 @@
 | [0027-remove-element](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0066-plus-one) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0704-binary-search) |
@@ -96,6 +97,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
 ## Sorting
 |  |
@@ -109,6 +111,7 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
@@ -124,6 +127,7 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
@@ -132,6 +136,7 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0096-unique-binary-search-trees) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Breadth-First Search
 |  |
