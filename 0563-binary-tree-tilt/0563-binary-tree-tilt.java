@@ -11,13 +11,13 @@ class Solution {
     public int solve(TreeNode root) {
 
         if(root == null) {
-            return 0;
+            return 0 ;
         }
 
         int left = solve(root.left);
         int right = solve(root.right);
 
-        ans += Math.abs(left - right);
+        ans += Math.abs(left -right);
 
         return left + right + root.val;
     }
