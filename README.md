@@ -39,6 +39,7 @@
 | [0058-length-of-last-word](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
+| [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 ## Trie
 |  |
 | ------- |
@@ -62,6 +63,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 ## String Matching
 |  |
 | ------- |
