@@ -1,33 +1,21 @@
 class Solution {
     public boolean isUnivalTree(TreeNode root) {
 
-        ArrayList<Integer> list = new ArrayList<>();
-
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(root);
-
-        while(!q.isEmpty()){
-
-            TreeNode curr = q.poll();
-
-            list.add(curr.val);
-
-            if(curr.left != null){
-                q.add(curr.left);
-            }
-
-            if(curr.right != null){
-                q.add(curr.right);
-            }
+          if(root == null){
+            return true;
         }
+      return solve(root,root.val);
+      
+    }
+    public boolean solve(TreeNode root,int value){
+      if(root==null){
+    return true;
+      }
 
-        for(int i = 1; i < list.size(); i++){
+      if(root.val!=value){
+        return false;
+      }
 
-            if(!list.get(i).equals(list.get(0))){
-                return false;
-            }
-        }
-
-        return true;
+      return solve(root.left, value) && solve (root.right,value);
     }
 }
