@@ -22,6 +22,7 @@
 | [0066-plus-one](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0066-plus-one) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0704-binary-search) |
 ## Hash Table
@@ -96,6 +97,7 @@
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
 ## Divide and Conquer
 |  |
@@ -106,6 +108,7 @@
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
+| [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 ## Quickselect
 |  |
 | ------- |
@@ -164,4 +167,8 @@
 |  |
 | ------- |
 | [0563-binary-tree-tilt](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0563-binary-tree-tilt) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
