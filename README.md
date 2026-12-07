@@ -26,6 +26,7 @@
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0896-monotonic-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0896-monotonic-array) |
+| [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Hash Table
 |  |
