@@ -29,6 +29,7 @@
 | [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
+| [1720-decode-xored-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1720-decode-xored-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Hash Table
 |  |
@@ -86,6 +87,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
 | [0868-binary-gap](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0868-binary-gap) |
+| [1720-decode-xored-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1720-decode-xored-array) |
 ## Simulation
 |  |
 | ------- |
