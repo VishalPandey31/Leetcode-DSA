@@ -28,6 +28,7 @@
 | [0896-monotonic-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
+| [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Hash Table
 |  |
