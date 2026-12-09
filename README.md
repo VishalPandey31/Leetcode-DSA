@@ -31,6 +31,7 @@
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
 | [1720-decode-xored-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1720-decode-xored-array) |
+| [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Hash Table
 |  |
@@ -94,6 +95,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
+| [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Dynamic Programming
 |  |
