@@ -32,6 +32,7 @@
 | [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
 | [1720-decode-xored-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1720-decode-xored-array) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
+| [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@
 | [0001-two-sum](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
+| [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 ## String
 |  |
 | ------- |
@@ -187,6 +189,7 @@
 | ------- |
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
+| [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 ## Quicksort
 |  |
 | ------- |
