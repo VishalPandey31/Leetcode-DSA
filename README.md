@@ -35,6 +35,7 @@
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3151-special-array-i) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
+| [3637-trionic-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3637-trionic-array-i) |
 ## Hash Table
 |  |
 | ------- |
