@@ -1,6 +1,3 @@
-
-import java.util.*;
-
 class Solution {
     public int findShortestSubArray(int[] nums) {
 
@@ -30,7 +27,6 @@ class Solution {
         return ans;
     }
 }
-
 
 // Synced seamlessly with LeetHub Pro
 // Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
