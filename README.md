@@ -25,6 +25,7 @@
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
+| [0697-degree-of-an-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0896-monotonic-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
@@ -41,6 +42,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0013-roman-to-integer) |
+| [0697-degree-of-an-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0697-degree-of-an-array) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 ## String
