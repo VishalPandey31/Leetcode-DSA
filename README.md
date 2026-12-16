@@ -38,6 +38,7 @@
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3151-special-array-i) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
+| [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
 | [3637-trionic-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3637-trionic-array-i) |
 ## Hash Table
 |  |
@@ -135,6 +136,7 @@
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
+| [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
 ## Quickselect
 |  |
 | ------- |
@@ -199,6 +201,7 @@
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
+| [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
 ## Quicksort
 |  |
 | ------- |
