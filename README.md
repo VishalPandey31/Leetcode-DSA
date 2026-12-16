@@ -40,6 +40,7 @@
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 | [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
 | [3637-trionic-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3637-trionic-array-i) |
+| [3925-concatenate-array-with-reverse](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 | [1920-build-array-from-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
+| [3925-concatenate-array-with-reverse](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
