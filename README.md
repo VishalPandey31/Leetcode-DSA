@@ -29,6 +29,7 @@
 | [0704-binary-search](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0704-binary-search) |
 | [0896-monotonic-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
@@ -86,6 +87,7 @@
 | [0088-merge-sorted-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -137,6 +139,7 @@
 | [0324-wiggle-sort-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0324-wiggle-sort-ii) |
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
 ## Quickselect
