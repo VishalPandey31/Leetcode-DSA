@@ -33,6 +33,7 @@
 | [0941-valid-mountain-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0941-valid-mountain-array) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [1470-shuffle-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
+| [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1720-decode-xored-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1720-decode-xored-array) |
 | [1920-build-array-from-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
@@ -63,6 +64,7 @@
 | [0344-reverse-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
+| [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 ## Trie
 |  |
 | ------- |
