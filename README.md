@@ -62,6 +62,7 @@
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
+| [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
 ## Trie
 |  |
 | ------- |
@@ -94,6 +95,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
 ## Binary Search
 |  |
 | ------- |
