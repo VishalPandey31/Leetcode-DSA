@@ -62,6 +62,7 @@
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
 | [0257-binary-tree-paths](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
@@ -90,6 +91,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
