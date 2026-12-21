@@ -65,6 +65,7 @@
 | [0541-reverse-string-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
 | [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 ## Trie
 |  |
@@ -74,6 +75,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0897-increasing-order-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0897-increasing-order-search-tree) |
 ## Linked List
 |  |
@@ -93,6 +95,7 @@
 | [0344-reverse-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0541-reverse-string-ii) |
 | [0696-count-binary-substrings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0696-count-binary-substrings) |
+| [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 ## String Matching
@@ -116,6 +119,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0067-add-binary) |
+| [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
