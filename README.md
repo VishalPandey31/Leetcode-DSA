@@ -70,6 +70,7 @@
 | [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0942-di-string-match](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0942-di-string-match) |
 | [1370-increasing-decreasing-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1370-increasing-decreasing-string) |
+| [1417-reformat-the-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1417-reformat-the-string) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 ## Trie
 |  |
