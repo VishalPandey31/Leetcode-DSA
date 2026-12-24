@@ -12,7 +12,6 @@ class Solution {
 
         while(ans.length() < s.length()){
 
-            // Increasing order
             for(int i = 0; i < 26; i++){
                 if(freq[i] > 0){
                     ans.append((char)(i + 'a'));
@@ -20,7 +19,6 @@ class Solution {
                 }
             }
 
-            // Decreasing order
             for(int i = 25; i >= 0; i--){
                 if(freq[i] > 0){
                     ans.append((char)(i + 'a'));
