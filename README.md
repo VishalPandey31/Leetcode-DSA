@@ -54,6 +54,7 @@
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
 | [1370-increasing-decreasing-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1370-increasing-decreasing-string) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
+| [2716-minimize-string-length](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2716-minimize-string-length) |
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 ## String
 |  |
@@ -75,6 +76,7 @@
 | [1417-reformat-the-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1417-reformat-the-string) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
+| [2716-minimize-string-length](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2716-minimize-string-length) |
 ## Trie
 |  |
 | ------- |
