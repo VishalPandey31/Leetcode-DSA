@@ -77,6 +77,7 @@
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
 | [2716-minimize-string-length](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2716-minimize-string-length) |
+| [3340-check-balanced-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3340-check-balanced-string) |
 ## Trie
 |  |
 | ------- |
