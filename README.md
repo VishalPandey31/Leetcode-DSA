@@ -39,6 +39,7 @@
 | [1920-build-array-from-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
+| [2717-semi-ordered-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2717-semi-ordered-permutation) |
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 | [3151-special-array-i](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3151-special-array-i) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
@@ -134,6 +135,7 @@
 | [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1929-concatenation-of-array) |
+| [2717-semi-ordered-permutation](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2717-semi-ordered-permutation) |
 | [3379-transformed-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3379-transformed-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Dynamic Programming
