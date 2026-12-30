@@ -1,18 +1,13 @@
 class Solution {
     public int minimizedStringLength(String s) {
+        
+           char[] arr = s.toCharArray();
 
-        HashSet<Character> set = new HashSet<>();
+    HashSet <Character> str=new HashSet<>();
+    for(int i=0;i<arr.length;i++){
+   str.add(arr[i]);
 
-        for(int i = 0; i < s.length(); i++) {
-
-            set.add(s.charAt(i));
-
-        }
-
-        return set.size();
+    }
+    return str.size();
     }
 }
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
