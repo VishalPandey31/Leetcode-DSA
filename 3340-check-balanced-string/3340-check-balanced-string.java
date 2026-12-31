@@ -1,25 +1,27 @@
 class Solution {
     public boolean isBalanced(String num) {
+         char [] str=num.toCharArray();
+          
+       int sum=0;
+       int  sum2=0;
+      for(int i=0;i<str.length;i+=2){
+          
+       if(str[i]>0){
+        sum+=str[i]-'0';
+       }
+        
+      }
+      for(int j=1;j<str.length;j+=2){
+         if(str[j]>0){
+            sum2+=str[j]-'0';
+      }
 
-        int even = 0;
-        int odd = 0;
+    }
 
-        for(int i = 0; i < num.length(); i++) {
-
-            int digit = num.charAt(i) - '0';
-
-            if(i % 2 == 0) {
-                even += digit;
-            }
-            else {
-                odd += digit;
-            }
-        }
-
-        return even == odd;
+    if (sum==sum2) {
+      return true;
+    }else{
+         return false;
+    }
     }
 }
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
