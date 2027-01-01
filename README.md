@@ -77,6 +77,7 @@
 | [1370-increasing-decreasing-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1370-increasing-decreasing-string) |
 | [1417-reformat-the-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1417-reformat-the-string) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
+| [1544-make-the-string-great](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1544-make-the-string-great) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
 | [2716-minimize-string-length](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2716-minimize-string-length) |
 | [3340-check-balanced-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3340-check-balanced-string) |
@@ -90,6 +91,7 @@
 | [0020-valid-parentheses](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0897-increasing-order-search-tree](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0897-increasing-order-search-tree) |
+| [1544-make-the-string-great](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1544-make-the-string-great) |
 ## Linked List
 |  |
 | ------- |
