@@ -73,6 +73,7 @@
 | [0796-rotate-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
 | [0942-di-string-match](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0942-di-string-match) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1370-increasing-decreasing-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1370-increasing-decreasing-string) |
 | [1417-reformat-the-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1417-reformat-the-string) |
 | [1528-shuffle-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1528-shuffle-string) |
@@ -154,6 +155,7 @@
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0605-can-place-flowers) |
 | [0942-di-string-match](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0942-di-string-match) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -232,6 +234,7 @@
 | ------- |
 | [0561-array-partition](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/0561-array-partition) |
 | [1122-relative-sort-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1122-relative-sort-array) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1370-increasing-decreasing-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1370-increasing-decreasing-string) |
 | [3046-split-the-array](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3046-split-the-array) |
 | [3467-transform-array-by-parity](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3467-transform-array-by-parity) |
