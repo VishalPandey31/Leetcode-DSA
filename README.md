@@ -80,6 +80,7 @@
 | [1544-make-the-string-great](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/1544-make-the-string-great) |
 | [2451-odd-string-difference](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2451-odd-string-difference) |
 | [2716-minimize-string-length](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/2716-minimize-string-length) |
+| [3110-score-of-a-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3110-score-of-a-string) |
 | [3340-check-balanced-string](https://github.com/VishalPandey31/Leetcode-DSA/tree/master/3340-check-balanced-string) |
 ## Trie
 |  |
